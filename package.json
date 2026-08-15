@@ -1,0 +1,16 @@
+{
+  "name": "datasharing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "How to share data with a statistician - developer tooling for authoring, linting, link-checking, and previewing the guide.",
+  "scripts": {
+    "lint": "markdownlint-cli2 \"**/*.md\"",
+    "check-links": "markdown-link-check --config .markdown-link-check.json README.md",
+    "preview": "markserv --port 8080 --livereloadport 35729 README.md"
+  },
+  "devDependencies": {
+    "markdown-link-check": "^3.13.7",
+    "markdownlint-cli2": "^0.18.1",
+    "markserv": "^1.17.4"
+  }
+}

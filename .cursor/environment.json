@@ -1,0 +1,10 @@
+{
+  "name": "datasharing",
+  "install": "npm ci",
+  "terminals": [
+    {
+      "name": "preview",
+      "command": "npm run preview"
+    }
+  ]
+}
