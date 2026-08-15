@@ -1,0 +1,27 @@
+{
+  // Relaxed rules that suit long-form prose documentation like README.md.
+  "config": {
+    "default": true,
+    // Prose paragraphs and tables are intentionally long; do not enforce a hard wrap.
+    "MD013": false,
+    // The guide uses repeated ordered-list "1." markers on purpose (renders as 1, 2, 3 on GitHub).
+    "MD029": false,
+    // Setext-style "===" headings are used for top-level titles.
+    "MD003": false,
+    // The guide nests "###" subsections directly under "====" top-level titles.
+    "MD001": false,
+    // The document uses several top-level "====" section titles by design.
+    "MD025": false,
+    // Bare duplicate headings are acceptable across distinct sections.
+    "MD024": false,
+    // Tolerate cosmetic trailing whitespace in the prose source.
+    "MD009": false,
+    // Tolerate extra blank lines used for visual separation between sections.
+    "MD012": false,
+    // Inline HTML is allowed for future rendered content.
+    "MD033": false
+  },
+  "ignores": [
+    "node_modules"
+  ]
+}
